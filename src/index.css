@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{font-synthesis:none;text-rendering:optimizeLegibility}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0e12;color:#f3f4ef;font-family:Manrope,ui-sans-serif,sans-serif}::selection{background:#d8ff62;color:#0b0e12}.container{width:min(1180px,calc(100% - 40px));margin:auto}.grid-bg{background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px}.display{font-family:"Space Grotesk",sans-serif;letter-spacing:-.065em}.hairline{border-color:#293039}.noise{position:relative}.noise:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}.focus-ring:focus-visible{outline:2px solid #d8ff62;outline-offset:4px}@media(max-width:640px){.container{width:min(100% - 28px,1180px)}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Narrow-screen QA guardrails */
+@media(max-width:360px){.display{overflow-wrap:anywhere}.container{min-width:0}.grid{min-width:0}.text-6xl,.text-8xl{overflow-wrap:anywhere}}
