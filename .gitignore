@@ -8,3 +8,5 @@ backend-repo-staging
 qa_screens
 skills
 .anton
+api
+.env.production
