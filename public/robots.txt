@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /admin
-Sitemap: https://devzoro.com/sitemap.xml
+Sitemap: https://www.devzoro.com/sitemap.xml
